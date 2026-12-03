@@ -1,0 +1,92 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Umbrella Corporation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PRIMEIRA TELA: LOGIN -->
+
+    <section id="tela-login" class="tela">
+
+        <div class="login-container">
+
+            <div class="topo">
+
+                <img src="images/Logo.png" alt="Umbrella Corporation">
+
+                <h1>UMBRELLA CORPORATION</h1>
+
+                <p>CENTRO DE PESQUISA BIOLÓGICO</p>
+
+            </div>
+
+            <div class="painel-login">
+
+                <h2>ACESSO RESTRITO</h2>
+
+                <label for="usuario">Usuário:</label>
+
+                <input
+                    type="text"
+                    id="usuario"
+                    placeholder="Digite seu usuário"
+                >
+
+                <label for="senha">Senha:</label>
+
+                <input
+                    type="password"
+                    id="senha"
+                    placeholder="Digite sua senha"
+                >
+
+                <button onclick="mostrarHistoria()">
+                    ENTRAR
+                </button>
+
+            </div>
+
+            <footer>
+                ACESSO SEM AUTORIZAÇÃO É ESTRITAMENTE PROIBIDO.
+            </footer>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEGUNDA TELA: HISTÓRIA -->
+
+    <section id="tela-historia" class="tela escondida">
+
+        <div class="quadro-dialogo">
+
+            <h2>MENSAGEM DA UMBRELLA CORPORATION</h2>
+
+            <p id="texto-historia">
+                ACESSO AO BANCO DE DADOS AUTORIZADO.
+            </p>
+
+            <button id="botao-proximo" onclick="proximoBalao()">
+                PRÓXIMO
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

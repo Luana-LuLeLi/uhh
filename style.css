@@ -1,0 +1,199 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* CONFIGURAÇÃO DAS TELAS */
+
+.tela {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.escondida {
+    display: none !important;
+}
+
+/* PRIMEIRA TELA */
+
+#tela-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000000;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* LOGO E TÍTULO */
+
+.topo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.topo img {
+    width: 260px;
+    height: 195px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.topo h1 {
+    background: #6B0606;
+    padding: 12px 30px;
+    font-size: 26px;
+}
+
+.topo p {
+    background: #121111;
+    padding: 8px;
+    font-size: 11px;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+/* PAINEL DE LOGIN */
+
+.painel-login {
+    background: #121111;
+    padding: 40px 45px;
+    width: 390px;
+    display: flex;
+    flex-direction: column;
+}
+
+.painel-login h2 {
+    text-align: center;
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.painel-login label {
+    background: #6B0606;
+    padding: 7px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.painel-login input {
+    padding: 12px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.painel-login button {
+    padding: 13px;
+    border: none;
+    background: #000000;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.painel-login button:hover {
+    background: #6B0606;
+}
+
+/* AVISO */
+
+footer {
+    margin-top: 20px;
+    background: #343232;
+    padding: 8px 15px;
+    font-size: 10px;
+    font-style: italic;
+}
+
+/* SEGUNDA TELA */
+
+#tela-historia {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("images/Empresa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 65px;
+}
+
+/* QUADRO DE DIÁLOGO */
+
+.quadro-dialogo {
+    background: rgba(18, 17, 17, 0.95);
+    width: 650px;
+    padding: 35px;
+    text-align: center;
+}
+
+.quadro-dialogo h2 {
+    color: #C62828;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.quadro-dialogo p {
+    background: #1B1818;
+    padding: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 65px;
+}
+
+.quadro-dialogo button {
+    margin-top: 20px;
+    padding: 12px 35px;
+    background: #8B0000;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.quadro-dialogo button:hover {
+    background: #B71C1C;
+}
+
+/* ADAPTAÇÃO PARA TELAS MENORES */
+
+@media (max-width: 600px) {
+
+    .topo h1 {
+        font-size: 19px;
+    }
+
+    .painel-login {
+        width: 90%;
+    }
+
+    .quadro-dialogo {
+        width: 90%;
+        padding: 20px;
+    }
+
+}
